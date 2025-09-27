@@ -1,0 +1,25 @@
+.container_nav {
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    background-color: grey;
+}
+
+.logo_nav {
+    margin-left: 32px;
+}
+
+.menu_nav {
+    margin-right: 32px;
+}
+
+.menu_nav > ul{
+    display: flex;
+    list-style-type: none;
+    gap: 40px;
+}
+
+.nav_item{
+    color: black;
+    text-decoration: none;
+}

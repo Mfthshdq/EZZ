@@ -1,11 +1,18 @@
-import logo from './logo.svg';
+import { Route, Routes } from 'react-router-dom';
 import './App.css';
+import AboutPage from './pages/AboutPage';
+import HomePage from './pages/HomePage';
+import BlogPage from './pages/BlogPage';
+import LoginPage from './pages/LoginPage';
 
 function App() {
   return (
-    <div className="App">
-      <h1>Name : YupYup</h1>
-    </div>
+      <Routes>
+        <Route path="/" element={<HomePage />} />
+        <Route path="/about" element={<AboutPage />} />
+        <Route path="/blog" element={<BlogPage/>} />
+        <Route path="/login" element={<LoginPage/>} />
+      </Routes>
   );
 }
 
